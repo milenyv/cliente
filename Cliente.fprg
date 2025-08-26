@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Cliente"/>
+        <attribute name="authors" value="murilo.vagoliveira"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 05:00:06 "/>
+        <attribute name="created" value="bXVyaWxvLnZhZ29saXZlaXJhO1NBTjA2NzQ0MDZXMTEtMTsyMDI1LTA4LTI2OyIwMjowMDo0MiAiOzM5NDM="/>
+        <attribute name="edited" value="bXVyaWxvLnZhZ29saXZlaXJhO1NBTjA2NzQ0MDZXMTEtMTsyMDI1LTA4LTI2OyIwNTowMDowNiAiOzE7NDA1NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Nome" type="String" array="False" size=""/>
+            <declare name="VIP" type="Boolean" array="False" size=""/>
+            <declare name="ValorCompra, ValorPagar, TipoCliente" type="Real" array="False" size=""/>
+            <output expression="&quot;Qual o seu nome?&quot;" newline="True"/>
+            <input variable="Nome"/>
+            <output expression="&quot;Qual o valor da compra?&quot;" newline="True"/>
+            <input variable="ValorCompra"/>
+            <output expression="&quot;Voc&#234; &#233; um cliente Vip? Se sim, digite 1, se nao, digite 2&quot;" newline="True"/>
+            <input variable="TipoCliente"/>
+            <assign variable="VIP" expression="TipoCliente == 1"/>
+            <if expression="VIP">
+                <then>
+                    <assign variable="ValorPagar" expression="ValorCompra - (Valorcompra *(10/100))"/>
+                </then>
+                <else>
+                    <assign variable="ValorPagar" expression="ValorCompra"/>
+                </else>
+            </if>
+            <output expression="&quot;Nome do Cliente: &quot; &amp; nome" newline="True"/>
+            <output expression="&quot;Valor da compra: R$&quot; &amp; ValorCompra" newline="True"/>
+            <output expression="&quot;Valor a pagar: R$&quot; &amp; ValorPagar" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
